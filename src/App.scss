@@ -1,0 +1,23 @@
+.title {
+  color: rgba(2, 92, 165, 0.664);
+}
+
+.card {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  gap: 10px; 
+  border: 1px solid #410202;
+  max-width: 250px;
+  flex-direction: column;
+}
+
+.card-img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+}
+.card-title {
+  color: aliceblue;
+}
